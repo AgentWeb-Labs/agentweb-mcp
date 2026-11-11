@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "us.agentweb/mcp",
+  "title": "AgentWeb",
+  "description": "Complete real tasks on websites through typed, verified actions instead of a browser.",
+  "version": "0.9.0",
+  "websiteUrl": "https://agentweb.us",
+  "repository": {
+    "url": "https://github.com/AgentWeb-Labs/agentweb-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.agentweb.us/mcp"
+    }
+  ]
+}
